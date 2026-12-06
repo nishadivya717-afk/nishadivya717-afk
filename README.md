@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Divya 👋
 
-<!--
-**nishadivya717-afk/nishadivya717-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Python Developer
 
-Here are some ideas to get you started:
+- 🎓 BCA Graduate (2025)
+- 💻 Python, Django, React.js
+- 🌐 HTML, CSS, JavaScript, SQL
+- 🚀 Interested in building web applications
+- 📫 Portfolio: https://divya-developer.netlify.app/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Projects
+- Electronics Shopping Portal
+- Tutorcen Website
+- Personal Portfolio
