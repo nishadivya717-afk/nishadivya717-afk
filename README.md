@@ -1,51 +1,50 @@
-# Hi, I'm Divya 👋
+# 👋 Hi, I'm Divya
 
-### Full Stack Developer | Python Developer
+### Python Developer | Full Stack Developer
 
-- 🎓 BCA Graduate (2025)
-- 💻 Python, Django, React.js
-- 🌐 HTML, CSS, JavaScript, SQL
-- 🚀 Interested in building web applications
-- 📫 Portfolio: https://divya-developer.netlify.app/
+BCA Graduate (2025) passionate about building modern, responsive web applications and learning new technologies.
 
-### My Projects
-- Electronics Shopping Portal
-- Tutorcen Website
-- Personal Portfolio
+---
 
-- ## 📊 GitHub Stats
+## 💻 Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishadivya717&show_icons=true&theme=tokyonight)
+**Frontend**
+- HTML5 · CSS3 · JavaScript
+- React.js
 
-## 💻 Most Used Languages
+**Backend**
+- Python
+- Django (Basic)
+- SQL
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishadivya717&layout=compact&theme=tokyonight)
+---
 
-## 👋 Welcome to My Profile
+## 🚀 Featured Projects
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=500&lines=Hi%2C+I'm+Divya;Python+Developer;Full+Stack+Developer;React+JS+Developer)](https://git.io/typing-svg)
+### 🛒 Electronics Shopping Portal
+React.js-based shopping application with product listing, search and product details.
 
-## 🚀 My Projects
+### 🌐 Tutorcen Website
+Responsive website built using HTML, CSS, JavaScript and React.js.
 
-[![Electronics Shopping Portal](https://github-readme-stats.vercel.app/api/pin/?username=nishadivya717&repo=Electronics-Shopping-Portal&theme=tokyonight)](https://github.com/nishadivya717/Electronics-Shopping-Portal)
+### 👩‍💻 Personal Portfolio
+My personal developer portfolio showcasing my skills and projects.
 
-[![Tutorcen Website](https://github-readme-stats.vercel.app/api/pin/?username=nishadivya717&repo=tutorcen-website&theme=tokyonight)](https://github.com/nishadivya717/tutorcen-website)
+---
 
-## 👀 Profile Visitors
+## 📊 GitHub Statistics
 
-![Visitors](https://komarev.com/ghpvc/?username=nishadivya717&color=blueviolet&style=flat-square)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishadivya717-afk&show_icons=true&theme=chartreuse-dark&hide_border=true)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishadivya717-afk&layout=compact&theme=chartreuse-dark&hide_border=true)
 
+---
 
-## 🚀 My Dynamic GitHub Cards
+## 🔗 Connect With Me
 
-![Hero](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/hero.svg)
+- 🌐 [Portfolio](https://divya-developer.netlify.app/)
+- 💻 [GitHub](https://github.com/nishadivya717-afk)
 
-![Stats](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/stats.svg)
+---
 
-![GitHub Graph](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/graph.svg)
-
-![Tech Stack](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/stack.svg)
-
-![Projects](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/tile-projects.svg)
-
+*Always learning. Always building. Always improving.*
