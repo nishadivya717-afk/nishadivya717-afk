@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Divya
 
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:14532d,100:39ff14&height=200&section=header&text=DIVYA&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18)
+
 ### Python Developer | Full Stack Developer
 
 BCA Graduate (2025) passionate about building modern, responsive web applications and learning new technologies.
