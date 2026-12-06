@@ -34,3 +34,18 @@
 ## 👀 Profile Visitors
 
 ![Visitors](https://komarev.com/ghpvc/?username=nishadivya717&color=blueviolet&style=flat-square)
+
+
+
+## 🚀 My Dynamic GitHub Cards
+
+![Hero](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/hero.svg)
+
+![Stats](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/stats.svg)
+
+![GitHub Graph](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/graph.svg)
+
+![Tech Stack](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/stack.svg)
+
+![Projects](https://raw.githubusercontent.com/nishadivya717-afk/DIVYA/main/cards/tile-projects.svg)
+
