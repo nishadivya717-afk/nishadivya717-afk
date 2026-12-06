@@ -12,3 +12,7 @@
 - Electronics Shopping Portal
 - Tutorcen Website
 - Personal Portfolio
+
+- ## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishadivya717&show_icons=true&theme=tokyonight)
